@@ -1,3 +1,9 @@
+<!-- ez-banner:start -->
+<p align="center">
+  <a href="https://fruitionservices.io"><img src="assets/banner.png" alt="Fruition" width="100%"></a>
+</p>
+<!-- ez-banner:end -->
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/fruition-full-dark.png">
